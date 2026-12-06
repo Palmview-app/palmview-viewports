@@ -1,0 +1,193 @@
+device_id,device,brand,type,os,year,screen_width,screen_height,dpr,browser,browser_version,orientation,page_width,page_height,page_height_scrolled,source,contributors
+iphone-18-pro-max,iPhone 18 Pro Max,Apple,phone,ios,2026,440,956,3,Safari,27,portrait,440,796,836,modelled,0
+iphone-18-pro-max,iPhone 18 Pro Max,Apple,phone,ios,2026,440,956,3,Safari,27,landscape,832,330,440,modelled,0
+iphone-18-pro-max,iPhone 18 Pro Max,Apple,phone,ios,2026,440,956,3,Chrome,158,portrait,440,755,840,modelled,0
+iphone-18-pro-max,iPhone 18 Pro Max,Apple,phone,ios,2026,440,956,3,Chrome,158,landscape,826,378,400,modelled,0
+iphone-18-pro-max,iPhone 18 Pro Max,Apple,phone,ios,2026,440,956,3,Facebook in-app browser,FBIOS 580,portrait,440,774,870,modelled,0
+iphone-18-pro,iPhone 18 Pro,Apple,phone,ios,2026,402,874,3,Safari,27,portrait,402,714,754,modelled,0
+iphone-18-pro,iPhone 18 Pro,Apple,phone,ios,2026,402,874,3,Safari,27,landscape,750,292,402,modelled,0
+iphone-18-pro,iPhone 18 Pro,Apple,phone,ios,2026,402,874,3,Chrome,158,portrait,402,673,758,modelled,0
+iphone-18-pro,iPhone 18 Pro,Apple,phone,ios,2026,402,874,3,Chrome,158,landscape,744,340,362,modelled,0
+iphone-18-pro,iPhone 18 Pro,Apple,phone,ios,2026,402,874,3,Facebook in-app browser,FBIOS 580,portrait,402,692,788,modelled,0
+iphone-duo-cover,iPhone Duo (folded),Apple,phone,ios,2026,466,678,3,Safari,27,portrait,382,580,618,published,0
+iphone-duo-cover,iPhone Duo (folded),Apple,phone,ios,2026,466,678,3,Safari,27,landscape,594,368,406,published,0
+iphone-duo,iPhone Duo (unfolded),Apple,phone,ios,2026,669,951,3,Safari,27,portrait,669,867,902,published,0
+iphone-duo,iPhone Duo (unfolded),Apple,phone,ios,2026,669,951,3,Safari,27,landscape,951,585,620,published,0
+iphone-17-pro-max,iPhone 17 Pro Max,Apple,phone,ios,2025,440,956,3,Safari,27,portrait,440,796,836,modelled,0
+iphone-17-pro-max,iPhone 17 Pro Max,Apple,phone,ios,2025,440,956,3,Safari,27,landscape,832,330,440,modelled,0
+iphone-17-pro-max,iPhone 17 Pro Max,Apple,phone,ios,2025,440,956,3,Chrome,158,portrait,440,755,840,modelled,0
+iphone-17-pro-max,iPhone 17 Pro Max,Apple,phone,ios,2025,440,956,3,Chrome,158,landscape,826,378,400,modelled,0
+iphone-17-pro-max,iPhone 17 Pro Max,Apple,phone,ios,2025,440,956,3,Facebook in-app browser,FBIOS 580,portrait,440,774,870,measured,0
+iphone-17-pro,iPhone 17 Pro,Apple,phone,ios,2025,402,874,3,Safari,27,portrait,402,714,754,measured,0
+iphone-17-pro,iPhone 17 Pro,Apple,phone,ios,2025,402,874,3,Safari,27,landscape,750,292,402,modelled,0
+iphone-17-pro,iPhone 17 Pro,Apple,phone,ios,2025,402,874,3,Chrome,158,portrait,402,673,758,modelled,0
+iphone-17-pro,iPhone 17 Pro,Apple,phone,ios,2025,402,874,3,Chrome,158,landscape,744,340,362,measured,0
+iphone-17-pro,iPhone 17 Pro,Apple,phone,ios,2025,402,874,3,Facebook in-app browser,FBIOS 580,portrait,402,692,788,measured,0
+iphone-air,iPhone Air,Apple,phone,ios,2025,420,912,3,Safari,27,portrait,420,752,792,modelled,0
+iphone-air,iPhone Air,Apple,phone,ios,2025,420,912,3,Safari,27,landscape,788,310,420,modelled,0
+iphone-air,iPhone Air,Apple,phone,ios,2025,420,912,3,Chrome,158,portrait,420,711,796,modelled,0
+iphone-air,iPhone Air,Apple,phone,ios,2025,420,912,3,Chrome,158,landscape,782,358,380,modelled,0
+iphone-air,iPhone Air,Apple,phone,ios,2025,420,912,3,Facebook in-app browser,FBIOS 580,portrait,420,730,826,modelled,0
+iphone-17,iPhone 17,Apple,phone,ios,2025,402,874,3,Safari,27,portrait,402,714,754,modelled,0
+iphone-17,iPhone 17,Apple,phone,ios,2025,402,874,3,Safari,27,landscape,750,292,402,modelled,0
+iphone-17,iPhone 17,Apple,phone,ios,2025,402,874,3,Chrome,158,portrait,402,673,758,modelled,0
+iphone-17,iPhone 17,Apple,phone,ios,2025,402,874,3,Chrome,158,landscape,744,340,362,modelled,0
+iphone-17,iPhone 17,Apple,phone,ios,2025,402,874,3,Facebook in-app browser,FBIOS 580,portrait,402,692,788,modelled,0
+iphone-17e,iPhone 17e,Apple,phone,ios,2026,390,844,3,Safari,27,portrait,390,699,739,modelled,0
+iphone-17e,iPhone 17e,Apple,phone,ios,2026,390,844,3,Safari,27,landscape,750,280,390,modelled,0
+iphone-17e,iPhone 17e,Apple,phone,ios,2026,390,844,3,Chrome,158,portrait,390,658,743,modelled,0
+iphone-17e,iPhone 17e,Apple,phone,ios,2026,390,844,3,Chrome,158,landscape,729,328,350,modelled,0
+iphone-17e,iPhone 17e,Apple,phone,ios,2026,390,844,3,Facebook in-app browser,FBIOS 580,portrait,390,677,773,modelled,0
+iphone-16-pro-max,iPhone 16 Pro Max,Apple,phone,ios,2024,440,956,3,Safari,27,portrait,440,796,836,modelled,0
+iphone-16-pro-max,iPhone 16 Pro Max,Apple,phone,ios,2024,440,956,3,Safari,27,landscape,832,330,440,modelled,0
+iphone-16-pro-max,iPhone 16 Pro Max,Apple,phone,ios,2024,440,956,3,Chrome,158,portrait,440,755,840,modelled,0
+iphone-16-pro-max,iPhone 16 Pro Max,Apple,phone,ios,2024,440,956,3,Chrome,158,landscape,826,378,400,modelled,0
+iphone-16-pro-max,iPhone 16 Pro Max,Apple,phone,ios,2024,440,956,3,Facebook in-app browser,FBIOS 580,portrait,440,774,870,modelled,0
+iphone-16-pro,iPhone 16 Pro,Apple,phone,ios,2024,402,874,3,Safari,27,portrait,402,714,754,modelled,0
+iphone-16-pro,iPhone 16 Pro,Apple,phone,ios,2024,402,874,3,Safari,27,landscape,750,292,402,modelled,0
+iphone-16-pro,iPhone 16 Pro,Apple,phone,ios,2024,402,874,3,Chrome,158,portrait,402,673,758,modelled,0
+iphone-16-pro,iPhone 16 Pro,Apple,phone,ios,2024,402,874,3,Chrome,158,landscape,744,340,362,modelled,0
+iphone-16-pro,iPhone 16 Pro,Apple,phone,ios,2024,402,874,3,Facebook in-app browser,FBIOS 580,portrait,402,692,788,modelled,0
+iphone-16-plus,iPhone 16 Plus,Apple,phone,ios,2024,430,932,3,Safari,27,portrait,430,775,815,modelled,0
+iphone-16-plus,iPhone 16 Plus,Apple,phone,ios,2024,430,932,3,Safari,27,landscape,814,320,430,modelled,0
+iphone-16-plus,iPhone 16 Plus,Apple,phone,ios,2024,430,932,3,Chrome,158,portrait,430,734,819,modelled,0
+iphone-16-plus,iPhone 16 Plus,Apple,phone,ios,2024,430,932,3,Chrome,158,landscape,805,368,390,modelled,0
+iphone-16-plus,iPhone 16 Plus,Apple,phone,ios,2024,430,932,3,Facebook in-app browser,FBIOS 580,portrait,430,753,849,modelled,0
+iphone-16,iPhone 16,Apple,phone,ios,2024,393,852,3,Safari,27,portrait,393,695,735,modelled,0
+iphone-16,iPhone 16,Apple,phone,ios,2024,393,852,3,Safari,27,landscape,734,283,393,measured,0
+iphone-16,iPhone 16,Apple,phone,ios,2024,393,852,3,Chrome,158,portrait,393,654,739,modelled,0
+iphone-16,iPhone 16,Apple,phone,ios,2024,393,852,3,Chrome,158,landscape,725,331,353,modelled,0
+iphone-16,iPhone 16,Apple,phone,ios,2024,393,852,3,Facebook in-app browser,FBIOS 580,portrait,393,673,769,modelled,0
+iphone-16e,iPhone 16e,Apple,phone,ios,2025,390,844,3,Safari,27,portrait,390,699,739,modelled,0
+iphone-16e,iPhone 16e,Apple,phone,ios,2025,390,844,3,Safari,27,landscape,750,280,390,modelled,0
+iphone-16e,iPhone 16e,Apple,phone,ios,2025,390,844,3,Chrome,158,portrait,390,658,743,modelled,0
+iphone-16e,iPhone 16e,Apple,phone,ios,2025,390,844,3,Chrome,158,landscape,729,328,350,modelled,0
+iphone-16e,iPhone 16e,Apple,phone,ios,2025,390,844,3,Facebook in-app browser,FBIOS 580,portrait,390,677,773,modelled,0
+iphone-15-pro-max,iPhone 15 Pro Max,Apple,phone,ios,2023,430,932,3,Safari,27,portrait,430,775,815,modelled,0
+iphone-15-pro-max,iPhone 15 Pro Max,Apple,phone,ios,2023,430,932,3,Safari,27,landscape,814,320,430,modelled,0
+iphone-15-pro-max,iPhone 15 Pro Max,Apple,phone,ios,2023,430,932,3,Chrome,158,portrait,430,734,819,modelled,0
+iphone-15-pro-max,iPhone 15 Pro Max,Apple,phone,ios,2023,430,932,3,Chrome,158,landscape,805,368,390,modelled,0
+iphone-15-pro-max,iPhone 15 Pro Max,Apple,phone,ios,2023,430,932,3,Facebook in-app browser,FBIOS 580,portrait,430,753,849,modelled,0
+iphone-15,iPhone 15,Apple,phone,ios,2023,393,852,3,Safari,27,portrait,393,695,735,modelled,0
+iphone-15,iPhone 15,Apple,phone,ios,2023,393,852,3,Safari,27,landscape,734,283,393,modelled,0
+iphone-15,iPhone 15,Apple,phone,ios,2023,393,852,3,Chrome,158,portrait,393,654,739,modelled,0
+iphone-15,iPhone 15,Apple,phone,ios,2023,393,852,3,Chrome,158,landscape,725,331,353,modelled,0
+iphone-15,iPhone 15,Apple,phone,ios,2023,393,852,3,Facebook in-app browser,FBIOS 580,portrait,393,673,769,modelled,0
+iphone-14-plus,iPhone 14 Plus,Apple,phone,ios,2022,428,926,3,Safari,27,portrait,428,781,821,modelled,0
+iphone-14-plus,iPhone 14 Plus,Apple,phone,ios,2022,428,926,3,Safari,27,landscape,832,318,428,modelled,0
+iphone-14-plus,iPhone 14 Plus,Apple,phone,ios,2022,428,926,3,Chrome,158,portrait,428,740,825,modelled,0
+iphone-14-plus,iPhone 14 Plus,Apple,phone,ios,2022,428,926,3,Chrome,158,landscape,811,366,388,modelled,0
+iphone-14-plus,iPhone 14 Plus,Apple,phone,ios,2022,428,926,3,Facebook in-app browser,FBIOS 580,portrait,428,759,855,modelled,0
+iphone-14,iPhone 14,Apple,phone,ios,2022,390,844,3,Safari,27,portrait,390,699,739,modelled,0
+iphone-14,iPhone 14,Apple,phone,ios,2022,390,844,3,Safari,27,landscape,750,280,390,modelled,0
+iphone-14,iPhone 14,Apple,phone,ios,2022,390,844,3,Chrome,158,portrait,390,658,743,modelled,0
+iphone-14,iPhone 14,Apple,phone,ios,2022,390,844,3,Chrome,158,landscape,729,328,350,modelled,0
+iphone-14,iPhone 14,Apple,phone,ios,2022,390,844,3,Facebook in-app browser,FBIOS 580,portrait,390,677,773,modelled,0
+iphone-13,iPhone 13,Apple,phone,ios,2021,390,844,3,Safari,27,portrait,390,699,739,modelled,0
+iphone-13,iPhone 13,Apple,phone,ios,2021,390,844,3,Safari,27,landscape,750,280,390,modelled,0
+iphone-13,iPhone 13,Apple,phone,ios,2021,390,844,3,Chrome,158,portrait,390,658,743,modelled,0
+iphone-13,iPhone 13,Apple,phone,ios,2021,390,844,3,Chrome,158,landscape,729,328,350,modelled,0
+iphone-13,iPhone 13,Apple,phone,ios,2021,390,844,3,Facebook in-app browser,FBIOS 580,portrait,390,677,773,modelled,0
+iphone-13-mini,iPhone 13 mini,Apple,phone,ios,2021,375,812,3,Safari,27,portrait,375,664,704,modelled,0
+iphone-13-mini,iPhone 13 mini,Apple,phone,ios,2021,375,812,3,Safari,27,landscape,712,265,375,modelled,0
+iphone-13-mini,iPhone 13 mini,Apple,phone,ios,2021,375,812,3,Chrome,158,portrait,375,623,708,modelled,0
+iphone-13-mini,iPhone 13 mini,Apple,phone,ios,2021,375,812,3,Chrome,158,landscape,694,313,335,modelled,0
+iphone-13-mini,iPhone 13 mini,Apple,phone,ios,2021,375,812,3,Facebook in-app browser,FBIOS 580,portrait,375,642,738,modelled,0
+iphone-11,iPhone 11,Apple,phone,ios,2019,414,896,2,Safari,27,portrait,414,750,790,modelled,0
+iphone-11,iPhone 11,Apple,phone,ios,2019,414,896,2,Safari,27,landscape,800,304,414,modelled,0
+iphone-11,iPhone 11,Apple,phone,ios,2019,414,896,2,Chrome,158,portrait,414,709,794,modelled,0
+iphone-11,iPhone 11,Apple,phone,ios,2019,414,896,2,Chrome,158,landscape,780,352,374,modelled,0
+iphone-11,iPhone 11,Apple,phone,ios,2019,414,896,2,Facebook in-app browser,FBIOS 580,portrait,414,728,824,modelled,0
+iphone-11-pro-max,iPhone 11 Pro Max,Apple,phone,ios,2019,414,896,3,Safari,27,portrait,414,754,794,modelled,0
+iphone-11-pro-max,iPhone 11 Pro Max,Apple,phone,ios,2019,414,896,3,Safari,27,landscape,808,304,414,modelled,0
+iphone-11-pro-max,iPhone 11 Pro Max,Apple,phone,ios,2019,414,896,3,Chrome,158,portrait,414,713,798,modelled,0
+iphone-11-pro-max,iPhone 11 Pro Max,Apple,phone,ios,2019,414,896,3,Chrome,158,landscape,784,352,374,modelled,0
+iphone-11-pro-max,iPhone 11 Pro Max,Apple,phone,ios,2019,414,896,3,Facebook in-app browser,FBIOS 580,portrait,414,732,828,modelled,0
+iphone-11-pro,iPhone 11 Pro,Apple,phone,ios,2019,375,812,3,Safari,27,portrait,375,670,710,modelled,0
+iphone-11-pro,iPhone 11 Pro,Apple,phone,ios,2019,375,812,3,Safari,27,landscape,724,265,375,modelled,0
+iphone-11-pro,iPhone 11 Pro,Apple,phone,ios,2019,375,812,3,Chrome,158,portrait,375,629,714,modelled,0
+iphone-11-pro,iPhone 11 Pro,Apple,phone,ios,2019,375,812,3,Chrome,158,landscape,700,313,335,modelled,0
+iphone-11-pro,iPhone 11 Pro,Apple,phone,ios,2019,375,812,3,Facebook in-app browser,FBIOS 580,portrait,375,648,744,modelled,0
+iphone-se-3,iPhone SE (3rd gen),Apple,phone,ios,2022,375,667,2,Safari,27,portrait,375,548,548,modelled,0
+iphone-se-3,iPhone SE (3rd gen),Apple,phone,ios,2022,375,667,2,Safari,27,landscape,667,325,325,modelled,0
+iphone-se-3,iPhone SE (3rd gen),Apple,phone,ios,2022,375,667,2,Chrome,158,portrait,375,548,548,modelled,0
+iphone-se-3,iPhone SE (3rd gen),Apple,phone,ios,2022,375,667,2,Chrome,158,landscape,667,325,325,modelled,0
+iphone-se-3,iPhone SE (3rd gen),Apple,phone,ios,2022,375,667,2,Facebook in-app browser,FBIOS 580,portrait,375,548,548,modelled,0
+galaxy-s26-ultra,Galaxy S26 Ultra,Samsung,phone,android,2026,412,891,3.5,Chrome,158,portrait,412,779,835,modelled,0
+galaxy-s26-ultra,Galaxy S26 Ultra,Samsung,phone,android,2026,412,891,3.5,Chrome,158,landscape,859,308,364,modelled,0
+galaxy-s26-plus,Galaxy S26+,Samsung,phone,android,2026,412,891,3.5,Chrome,158,portrait,412,779,835,modelled,0
+galaxy-s26-plus,Galaxy S26+,Samsung,phone,android,2026,412,891,3.5,Chrome,158,landscape,859,308,364,modelled,0
+galaxy-s26,Galaxy S26,Samsung,phone,android,2026,360,780,3,Chrome,158,portrait,360,668,724,modelled,0
+galaxy-s26,Galaxy S26,Samsung,phone,android,2026,360,780,3,Chrome,158,landscape,748,256,312,modelled,0
+galaxy-s25-ultra,Galaxy S25 Ultra,Samsung,phone,android,2025,412,891,3.5,Chrome,158,portrait,412,779,835,modelled,0
+galaxy-s25-ultra,Galaxy S25 Ultra,Samsung,phone,android,2025,412,891,3.5,Chrome,158,landscape,859,308,364,modelled,0
+galaxy-s25,Galaxy S25,Samsung,phone,android,2025,360,780,3,Chrome,158,portrait,360,668,724,modelled,0
+galaxy-s25,Galaxy S25,Samsung,phone,android,2025,360,780,3,Chrome,158,landscape,748,256,312,modelled,0
+galaxy-s24,Galaxy S24,Samsung,phone,android,2024,360,780,3,Chrome,158,portrait,360,668,724,modelled,0
+galaxy-s24,Galaxy S24,Samsung,phone,android,2024,360,780,3,Chrome,158,landscape,748,256,312,modelled,0
+galaxy-s25-fe,Galaxy S25 FE,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,portrait,384,720,776,modelled,0
+galaxy-s25-fe,Galaxy S25 FE,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,landscape,800,280,336,modelled,0
+galaxy-a56,Galaxy A56,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,portrait,384,720,776,modelled,0
+galaxy-a56,Galaxy A56,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,landscape,800,280,336,modelled,0
+galaxy-a36,Galaxy A36,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,portrait,384,720,776,modelled,0
+galaxy-a36,Galaxy A36,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,landscape,800,280,336,modelled,0
+galaxy-a26,Galaxy A26,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,portrait,384,720,776,modelled,0
+galaxy-a26,Galaxy A26,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,landscape,800,280,336,modelled,0
+galaxy-a17,Galaxy A17 5G,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,portrait,384,720,776,modelled,0
+galaxy-a17,Galaxy A17 5G,Samsung,phone,android,2025,384,832,2.8125,Chrome,158,landscape,800,280,336,modelled,0
+galaxy-a07,Galaxy A07,Samsung,phone,android,2025,360,800,2,Chrome,158,portrait,360,688,744,modelled,0
+galaxy-a07,Galaxy A07,Samsung,phone,android,2025,360,800,2,Chrome,158,landscape,768,256,312,modelled,0
+galaxy-z-fold7-cover,Galaxy Z Fold7 (folded),Samsung,phone,android,2025,412,960,2.625,Chrome,158,portrait,412,848,904,modelled,0
+galaxy-z-fold7-cover,Galaxy Z Fold7 (folded),Samsung,phone,android,2025,412,960,2.625,Chrome,158,landscape,928,308,364,modelled,0
+galaxy-z-fold7,Galaxy Z Fold7 (unfolded),Samsung,phone,android,2025,984,1092,2,Chrome,158,portrait,984,980,1036,modelled,0
+galaxy-z-fold7,Galaxy Z Fold7 (unfolded),Samsung,phone,android,2025,984,1092,2,Chrome,158,landscape,1060,880,936,modelled,0
+galaxy-z-flip7,Galaxy Z Flip7,Samsung,phone,android,2025,360,840,3,Chrome,158,portrait,360,728,784,modelled,0
+galaxy-z-flip7,Galaxy Z Flip7,Samsung,phone,android,2025,360,840,3,Chrome,158,landscape,808,256,312,modelled,0
+pixel-10-pro-xl,Pixel 10 Pro XL,Google,phone,android,2025,448,997,3,Chrome,158,portrait,448,866,922,modelled,0
+pixel-10-pro-xl,Pixel 10 Pro XL,Google,phone,android,2025,448,997,3,Chrome,158,landscape,948,344,400,modelled,0
+pixel-10-pro,Pixel 10 Pro,Google,phone,android,2025,427,952,3,Chrome,158,portrait,427,840,896,modelled,0
+pixel-10-pro,Pixel 10 Pro,Google,phone,android,2025,427,952,3,Chrome,158,landscape,920,323,379,modelled,0
+pixel-10,Pixel 10,Google,phone,android,2025,412,923,2.625,Chrome,158,portrait,412,811,867,modelled,0
+pixel-10,Pixel 10,Google,phone,android,2025,412,923,2.625,Chrome,158,landscape,891,308,364,modelled,0
+pixel-10a,Pixel 10a,Google,phone,android,2026,412,923,2.625,Chrome,158,portrait,412,811,867,modelled,0
+pixel-10a,Pixel 10a,Google,phone,android,2026,412,923,2.625,Chrome,158,landscape,891,308,364,modelled,0
+pixel-9-pro-xl,Pixel 9 Pro XL,Google,phone,android,2024,448,997,3,Chrome,158,portrait,448,866,922,measured,0
+pixel-9-pro-xl,Pixel 9 Pro XL,Google,phone,android,2024,448,997,3,Chrome,158,landscape,948,344,400,modelled,0
+pixel-9-pro,Pixel 9 Pro,Google,phone,android,2024,427,952,3,Chrome,158,portrait,427,840,896,modelled,0
+pixel-9-pro,Pixel 9 Pro,Google,phone,android,2024,427,952,3,Chrome,158,landscape,920,323,379,modelled,0
+pixel-9,Pixel 9,Google,phone,android,2024,412,923,2.625,Chrome,158,portrait,412,811,867,modelled,0
+pixel-9,Pixel 9,Google,phone,android,2024,412,923,2.625,Chrome,158,landscape,891,308,364,modelled,0
+pixel-9a,Pixel 9a,Google,phone,android,2025,412,923,2.625,Chrome,158,portrait,412,811,867,modelled,0
+pixel-9a,Pixel 9a,Google,phone,android,2025,412,923,2.625,Chrome,158,landscape,891,308,364,modelled,0
+pixel-8,Pixel 8,Google,phone,android,2023,412,915,2.625,Chrome,158,portrait,412,803,859,modelled,0
+pixel-8,Pixel 8,Google,phone,android,2023,412,915,2.625,Chrome,158,landscape,883,308,364,modelled,0
+pixel-10-pro-fold-cover,Pixel 10 Pro Fold (folded),Google,phone,android,2025,412,900,2.625,Chrome,158,portrait,412,788,844,modelled,0
+pixel-10-pro-fold-cover,Pixel 10 Pro Fold (folded),Google,phone,android,2025,412,900,2.625,Chrome,158,landscape,868,308,364,modelled,0
+pixel-10-pro-fold,Pixel 10 Pro Fold (unfolded),Google,phone,android,2025,791,820,2.625,Chrome,158,portrait,791,708,764,modelled,0
+pixel-10-pro-fold,Pixel 10 Pro Fold (unfolded),Google,phone,android,2025,791,820,2.625,Chrome,158,landscape,788,687,743,modelled,0
+redmi-note-14,Redmi Note 14,Xiaomi,phone,android,2025,393,873,2.75,Chrome,158,portrait,393,761,817,modelled,0
+redmi-note-14,Redmi Note 14,Xiaomi,phone,android,2025,393,873,2.75,Chrome,158,landscape,841,289,345,modelled,0
+redmi-a5,Redmi A5,Xiaomi,phone,android,2025,360,820,2,Chrome,158,portrait,360,708,764,modelled,0
+redmi-a5,Redmi A5,Xiaomi,phone,android,2025,360,820,2,Chrome,158,landscape,788,256,312,modelled,0
+oneplus-13,OnePlus 13,OnePlus,phone,android,2025,412,905,3.5,Chrome,158,portrait,412,793,849,modelled,0
+oneplus-13,OnePlus 13,OnePlus,phone,android,2025,412,905,3.5,Chrome,158,landscape,873,308,364,modelled,0
+moto-g-2025,Moto G (2025),Motorola,phone,android,2025,360,802,2,Chrome,158,portrait,360,690,746,modelled,0
+moto-g-2025,Moto G (2025),Motorola,phone,android,2025,360,802,2,Chrome,158,landscape,770,256,312,modelled,0
+ipad-pro-13-m5,"iPad Pro 13"" (M5)",Apple,tablet,ios,2026,1032,1376,2,Safari,27,portrait,1032,1244,1319,modelled,0
+ipad-pro-13-m5,"iPad Pro 13"" (M5)",Apple,tablet,ios,2026,1032,1376,2,Safari,27,landscape,1376,900,975,modelled,0
+ipad-pro-11-m5,"iPad Pro 11"" (M5)",Apple,tablet,ios,2026,834,1210,2,Safari,27,portrait,834,1078,1153,modelled,0
+ipad-pro-11-m5,"iPad Pro 11"" (M5)",Apple,tablet,ios,2026,834,1210,2,Safari,27,landscape,1210,702,777,modelled,0
+ipad-air-13,"iPad Air 13""",Apple,tablet,ios,2026,1024,1366,2,Safari,27,portrait,1024,1234,1309,modelled,0
+ipad-air-13,"iPad Air 13""",Apple,tablet,ios,2026,1024,1366,2,Safari,27,landscape,1366,892,967,modelled,0
+ipad-air-11,"iPad Air 11""",Apple,tablet,ios,2026,820,1180,2,Safari,27,portrait,820,1048,1123,measured,0
+ipad-air-11,"iPad Air 11""",Apple,tablet,ios,2026,820,1180,2,Safari,27,landscape,1180,688,763,modelled,0
+ipad-11,iPad (A16),Apple,tablet,ios,2025,820,1180,2,Safari,27,portrait,820,1048,1123,modelled,0
+ipad-11,iPad (A16),Apple,tablet,ios,2025,820,1180,2,Safari,27,landscape,1180,688,763,modelled,0
+ipad-9,iPad (9th gen),Apple,tablet,ios,2021,810,1080,2,Safari,27,portrait,810,948,1023,modelled,0
+ipad-9,iPad (9th gen),Apple,tablet,ios,2021,810,1080,2,Safari,27,landscape,1080,678,753,modelled,0
+ipad-mini-7,iPad mini,Apple,tablet,ios,2024,744,1133,2,Safari,27,portrait,744,1001,1076,measured,0
+ipad-mini-7,iPad mini,Apple,tablet,ios,2024,744,1133,2,Safari,27,landscape,1133,612,687,modelled,0
+galaxy-tab-s11,Galaxy Tab S11,Samsung,tablet,android,2025,800,1280,2,Chrome,158,portrait,800,1132,1132,modelled,0
+galaxy-tab-s11,Galaxy Tab S11,Samsung,tablet,android,2025,800,1280,2,Chrome,158,landscape,1280,652,652,modelled,0
+galaxy-tab-a9-plus,Galaxy Tab A9+,Samsung,tablet,android,2023,600,960,2,Chrome,158,portrait,600,812,812,modelled,0
+galaxy-tab-a9-plus,Galaxy Tab A9+,Samsung,tablet,android,2023,600,960,2,Chrome,158,landscape,960,452,452,modelled,0

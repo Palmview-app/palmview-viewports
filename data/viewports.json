@@ -1,0 +1,3350 @@
+{
+  "name": "Palmview open viewport data",
+  "description": "How much room real phone and tablet browsers give a web page, in CSS pixels, with the browser bars showing and after they shrink on scroll.",
+  "version": "2026-12-06",
+  "license": "CC BY 4.0",
+  "attribution": "Palmview viewport data, palmview.app/viewports",
+  "homepage": "https://palmview.app/viewports",
+  "contribute": "https://palmview.app/measure",
+  "fields": {
+    "screen.width / screen.height": "Full screen in CSS pixels, upright (what screen.width and screen.height report).",
+    "screen.confirmed": "true when the screen size is confirmed by two or more independent sources.",
+    "width": "Page width in CSS pixels (window.innerWidth).",
+    "height": "Page height with the browser bars showing (100svh, window.innerHeight before scrolling).",
+    "heightScrolled": "Page height after the bars shrink on scroll (100lvh). Equal to height when the bars never shrink.",
+    "source": "measured: this device, browser and orientation was measured on real hardware. published: from an official source. modelled: browser bars measured on another device, applied to this screen.",
+    "contributors": "Community results received for this combination."
+  },
+  "devices": [
+    {
+      "id": "iphone-18-pro-max",
+      "name": "iPhone 18 Pro Max",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 440,
+        "height": 956,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 440,
+            "height": 796,
+            "heightScrolled": 836,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 832,
+            "height": 330,
+            "heightScrolled": 440,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 440,
+            "height": 755,
+            "heightScrolled": 840,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 826,
+            "height": 378,
+            "heightScrolled": 400,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 440,
+            "height": 774,
+            "heightScrolled": 870,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-18-pro",
+      "name": "iPhone 18 Pro",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 402,
+        "height": 874,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 402,
+            "height": 714,
+            "heightScrolled": 754,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 750,
+            "height": 292,
+            "heightScrolled": 402,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 402,
+            "height": 673,
+            "heightScrolled": 758,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 744,
+            "height": 340,
+            "heightScrolled": 362,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 402,
+            "height": 692,
+            "heightScrolled": 788,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-duo-cover",
+      "name": "iPhone Duo (folded)",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2026,
+      "foldable": true,
+      "screen": {
+        "width": 466,
+        "height": 678,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "duo cover",
+        "duo outer",
+        "iphone fold",
+        "iphone ultra",
+        "foldable iphone"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 382,
+            "height": 580,
+            "heightScrolled": 618,
+            "source": "published",
+            "note": "WebKit, \"WebKit Features for Safari 27.1\" (Oct 2026)",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 594,
+            "height": 368,
+            "heightScrolled": 406,
+            "source": "published",
+            "note": "WebKit, \"WebKit Features for Safari 27.1\" (Oct 2026)",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-duo",
+      "name": "iPhone Duo (unfolded)",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2026,
+      "foldable": true,
+      "screen": {
+        "width": 669,
+        "height": 951,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "duo inner",
+        "duo open",
+        "iphone fold",
+        "iphone ultra",
+        "foldable iphone"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 669,
+            "height": 867,
+            "heightScrolled": 902,
+            "source": "published",
+            "note": "WebKit, \"WebKit Features for Safari 27.1\" (Oct 2026)",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 951,
+            "height": 585,
+            "heightScrolled": 620,
+            "source": "published",
+            "note": "WebKit, \"WebKit Features for Safari 27.1\" (Oct 2026)",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-17-pro-max",
+      "name": "iPhone 17 Pro Max",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 440,
+        "height": 956,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 440,
+            "height": 796,
+            "heightScrolled": 836,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 832,
+            "height": 330,
+            "heightScrolled": 440,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 440,
+            "height": 755,
+            "heightScrolled": 840,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 826,
+            "height": 378,
+            "heightScrolled": 400,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 440,
+            "height": 774,
+            "heightScrolled": 870,
+            "source": "measured",
+            "note": "Measured on iPhone 17 Pro Max, FBIOS 580 (Dec 2026)",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-17-pro",
+      "name": "iPhone 17 Pro",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 402,
+        "height": 874,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 402,
+            "height": 714,
+            "heightScrolled": 754,
+            "source": "measured",
+            "note": "Measured on iPhone 17 Pro, Safari 27 (Nov 2026)",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 750,
+            "height": 292,
+            "heightScrolled": 402,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 402,
+            "height": 673,
+            "heightScrolled": 758,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 744,
+            "height": 340,
+            "heightScrolled": 362,
+            "source": "measured",
+            "note": "Measured on iPhone 17 Pro, Chrome 158 (Dec 2026)",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 402,
+            "height": 692,
+            "heightScrolled": 788,
+            "source": "measured",
+            "note": "Measured on iPhone 17 Pro, FBIOS 580 (Dec 2026)",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-air",
+      "name": "iPhone Air",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 420,
+        "height": 912,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 420,
+            "height": 752,
+            "heightScrolled": 792,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 788,
+            "height": 310,
+            "heightScrolled": 420,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 420,
+            "height": 711,
+            "heightScrolled": 796,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 782,
+            "height": 358,
+            "heightScrolled": 380,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 420,
+            "height": 730,
+            "heightScrolled": 826,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-17",
+      "name": "iPhone 17",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 402,
+        "height": 874,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 402,
+            "height": 714,
+            "heightScrolled": 754,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 750,
+            "height": 292,
+            "heightScrolled": 402,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 402,
+            "height": 673,
+            "heightScrolled": 758,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 744,
+            "height": 340,
+            "heightScrolled": 362,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 402,
+            "height": 692,
+            "heightScrolled": 788,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-17e",
+      "name": "iPhone 17e",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 390,
+        "height": 844,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 390,
+            "height": 699,
+            "heightScrolled": 739,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 750,
+            "height": 280,
+            "heightScrolled": 390,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 390,
+            "height": 658,
+            "heightScrolled": 743,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 729,
+            "height": 328,
+            "heightScrolled": 350,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 390,
+            "height": 677,
+            "heightScrolled": 773,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-16-pro-max",
+      "name": "iPhone 16 Pro Max",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2024,
+      "foldable": false,
+      "screen": {
+        "width": 440,
+        "height": 956,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 440,
+            "height": 796,
+            "heightScrolled": 836,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 832,
+            "height": 330,
+            "heightScrolled": 440,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 440,
+            "height": 755,
+            "heightScrolled": 840,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 826,
+            "height": 378,
+            "heightScrolled": 400,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 440,
+            "height": 774,
+            "heightScrolled": 870,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-16-pro",
+      "name": "iPhone 16 Pro",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2024,
+      "foldable": false,
+      "screen": {
+        "width": 402,
+        "height": 874,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 402,
+            "height": 714,
+            "heightScrolled": 754,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 750,
+            "height": 292,
+            "heightScrolled": 402,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 402,
+            "height": 673,
+            "heightScrolled": 758,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 744,
+            "height": 340,
+            "heightScrolled": 362,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 402,
+            "height": 692,
+            "heightScrolled": 788,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-16-plus",
+      "name": "iPhone 16 Plus",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2024,
+      "foldable": false,
+      "screen": {
+        "width": 430,
+        "height": 932,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "15 plus"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 430,
+            "height": 775,
+            "heightScrolled": 815,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 814,
+            "height": 320,
+            "heightScrolled": 430,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 430,
+            "height": 734,
+            "heightScrolled": 819,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 805,
+            "height": 368,
+            "heightScrolled": 390,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 430,
+            "height": 753,
+            "heightScrolled": 849,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-16",
+      "name": "iPhone 16",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2024,
+      "foldable": false,
+      "screen": {
+        "width": 393,
+        "height": 852,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 393,
+            "height": 695,
+            "heightScrolled": 735,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 734,
+            "height": 283,
+            "heightScrolled": 393,
+            "source": "measured",
+            "note": "Measured on iPhone 16, Safari 27 (Nov 2026)",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 393,
+            "height": 654,
+            "heightScrolled": 739,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 725,
+            "height": 331,
+            "heightScrolled": 353,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 393,
+            "height": 673,
+            "heightScrolled": 769,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-16e",
+      "name": "iPhone 16e",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 390,
+        "height": 844,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 390,
+            "height": 699,
+            "heightScrolled": 739,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 750,
+            "height": 280,
+            "heightScrolled": 390,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 390,
+            "height": 658,
+            "heightScrolled": 743,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 729,
+            "height": 328,
+            "heightScrolled": 350,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 390,
+            "height": 677,
+            "heightScrolled": 773,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-15-pro-max",
+      "name": "iPhone 15 Pro Max",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2023,
+      "foldable": false,
+      "screen": {
+        "width": 430,
+        "height": 932,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "14 pro max"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 430,
+            "height": 775,
+            "heightScrolled": 815,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 814,
+            "height": 320,
+            "heightScrolled": 430,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 430,
+            "height": 734,
+            "heightScrolled": 819,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 805,
+            "height": 368,
+            "heightScrolled": 390,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 430,
+            "height": 753,
+            "heightScrolled": 849,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-15",
+      "name": "iPhone 15",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2023,
+      "foldable": false,
+      "screen": {
+        "width": 393,
+        "height": 852,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "15 pro",
+        "14 pro"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 393,
+            "height": 695,
+            "heightScrolled": 735,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 734,
+            "height": 283,
+            "heightScrolled": 393,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 393,
+            "height": 654,
+            "heightScrolled": 739,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 725,
+            "height": 331,
+            "heightScrolled": 353,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 393,
+            "height": 673,
+            "heightScrolled": 769,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-14-plus",
+      "name": "iPhone 14 Plus",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2022,
+      "foldable": false,
+      "screen": {
+        "width": 428,
+        "height": 926,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "13 pro max",
+        "12 pro max"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 428,
+            "height": 781,
+            "heightScrolled": 821,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 832,
+            "height": 318,
+            "heightScrolled": 428,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 428,
+            "height": 740,
+            "heightScrolled": 825,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 811,
+            "height": 366,
+            "heightScrolled": 388,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 428,
+            "height": 759,
+            "heightScrolled": 855,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-14",
+      "name": "iPhone 14",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2022,
+      "foldable": false,
+      "screen": {
+        "width": 390,
+        "height": 844,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 390,
+            "height": 699,
+            "heightScrolled": 739,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 750,
+            "height": 280,
+            "heightScrolled": 390,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 390,
+            "height": 658,
+            "heightScrolled": 743,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 729,
+            "height": 328,
+            "heightScrolled": 350,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 390,
+            "height": 677,
+            "heightScrolled": 773,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-13",
+      "name": "iPhone 13",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2021,
+      "foldable": false,
+      "screen": {
+        "width": 390,
+        "height": 844,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "13 pro",
+        "12",
+        "12 pro"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 390,
+            "height": 699,
+            "heightScrolled": 739,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 750,
+            "height": 280,
+            "heightScrolled": 390,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 390,
+            "height": 658,
+            "heightScrolled": 743,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 729,
+            "height": 328,
+            "heightScrolled": 350,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 390,
+            "height": 677,
+            "heightScrolled": 773,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-13-mini",
+      "name": "iPhone 13 mini",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2021,
+      "foldable": false,
+      "screen": {
+        "width": 375,
+        "height": 812,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "12 mini"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 375,
+            "height": 664,
+            "heightScrolled": 704,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 712,
+            "height": 265,
+            "heightScrolled": 375,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 375,
+            "height": 623,
+            "heightScrolled": 708,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 694,
+            "height": 313,
+            "heightScrolled": 335,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 375,
+            "height": 642,
+            "heightScrolled": 738,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-11",
+      "name": "iPhone 11",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2019,
+      "foldable": false,
+      "screen": {
+        "width": 414,
+        "height": 896,
+        "dpr": 2,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "xr"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 414,
+            "height": 750,
+            "heightScrolled": 790,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 800,
+            "height": 304,
+            "heightScrolled": 414,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 414,
+            "height": 709,
+            "heightScrolled": 794,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 780,
+            "height": 352,
+            "heightScrolled": 374,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 414,
+            "height": 728,
+            "heightScrolled": 824,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-11-pro-max",
+      "name": "iPhone 11 Pro Max",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2019,
+      "foldable": false,
+      "screen": {
+        "width": 414,
+        "height": 896,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "xs max"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 414,
+            "height": 754,
+            "heightScrolled": 794,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 808,
+            "height": 304,
+            "heightScrolled": 414,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 414,
+            "height": 713,
+            "heightScrolled": 798,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 784,
+            "height": 352,
+            "heightScrolled": 374,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 414,
+            "height": 732,
+            "heightScrolled": 828,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-11-pro",
+      "name": "iPhone 11 Pro",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2019,
+      "foldable": false,
+      "screen": {
+        "width": 375,
+        "height": 812,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "x",
+        "xs"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 375,
+            "height": 670,
+            "heightScrolled": 710,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 724,
+            "height": 265,
+            "heightScrolled": 375,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 375,
+            "height": 629,
+            "heightScrolled": 714,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 700,
+            "height": 313,
+            "heightScrolled": 335,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 375,
+            "height": 648,
+            "heightScrolled": 744,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iphone-se-3",
+      "name": "iPhone SE (3rd gen)",
+      "brand": "Apple",
+      "type": "phone",
+      "os": "ios",
+      "year": 2022,
+      "foldable": false,
+      "screen": {
+        "width": 375,
+        "height": 667,
+        "dpr": 2,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "se 2",
+        "se 2nd gen",
+        "8",
+        "7",
+        "6s"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 375,
+            "height": 548,
+            "heightScrolled": 548,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 667,
+            "height": 325,
+            "heightScrolled": 325,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "chrome-ios",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 375,
+            "height": 548,
+            "heightScrolled": 548,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 667,
+            "height": 325,
+            "heightScrolled": 325,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        },
+        {
+          "browser": "facebook-ios",
+          "name": "Facebook in-app browser",
+          "version": "FBIOS 580",
+          "portrait": {
+            "width": 375,
+            "height": 548,
+            "heightScrolled": 548,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s26-ultra",
+      "name": "Galaxy S26 Ultra",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 412,
+        "height": 891,
+        "dpr": 3.5,
+        "confirmed": false
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 779,
+            "heightScrolled": 835,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 859,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s26-plus",
+      "name": "Galaxy S26+",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 412,
+        "height": 891,
+        "dpr": 3.5,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "s26 plus"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 779,
+            "heightScrolled": 835,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 859,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s26",
+      "name": "Galaxy S26",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 360,
+        "height": 780,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 360,
+            "height": 668,
+            "heightScrolled": 724,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 748,
+            "height": 256,
+            "heightScrolled": 312,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s25-ultra",
+      "name": "Galaxy S25 Ultra",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 412,
+        "height": 891,
+        "dpr": 3.5,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "s25 plus",
+        "s25+",
+        "s25 edge",
+        "s24 ultra",
+        "s24+"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 779,
+            "heightScrolled": 835,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 859,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s25",
+      "name": "Galaxy S25",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 360,
+        "height": 780,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "s23"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 360,
+            "height": 668,
+            "heightScrolled": 724,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 748,
+            "height": 256,
+            "heightScrolled": 312,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s24",
+      "name": "Galaxy S24",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2024,
+      "foldable": false,
+      "screen": {
+        "width": 360,
+        "height": 780,
+        "dpr": 3,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 360,
+            "height": 668,
+            "heightScrolled": 724,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 748,
+            "height": 256,
+            "heightScrolled": 312,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s25-fe",
+      "name": "Galaxy S25 FE",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 384,
+        "height": 832,
+        "dpr": 2.8125,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "s24 fe"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 384,
+            "height": 720,
+            "heightScrolled": 776,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 800,
+            "height": 280,
+            "heightScrolled": 336,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a56",
+      "name": "Galaxy A56",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 384,
+        "height": 832,
+        "dpr": 2.8125,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "a55",
+        "a57"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 384,
+            "height": 720,
+            "heightScrolled": 776,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 800,
+            "height": 280,
+            "heightScrolled": 336,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a36",
+      "name": "Galaxy A36",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 384,
+        "height": 832,
+        "dpr": 2.8125,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "a35",
+        "a37"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 384,
+            "height": 720,
+            "heightScrolled": 776,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 800,
+            "height": 280,
+            "heightScrolled": 336,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a26",
+      "name": "Galaxy A26",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 384,
+        "height": 832,
+        "dpr": 2.8125,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "a25"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 384,
+            "height": 720,
+            "heightScrolled": 776,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 800,
+            "height": 280,
+            "heightScrolled": 336,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a17",
+      "name": "Galaxy A17 5G",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 384,
+        "height": 832,
+        "dpr": 2.8125,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "a16",
+        "a16 5g",
+        "a15"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 384,
+            "height": 720,
+            "heightScrolled": 776,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 800,
+            "height": 280,
+            "heightScrolled": 336,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-a07",
+      "name": "Galaxy A07",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 360,
+        "height": 800,
+        "dpr": 2,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "a06",
+        "a05",
+        "a05s"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 360,
+            "height": 688,
+            "heightScrolled": 744,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 768,
+            "height": 256,
+            "heightScrolled": 312,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-z-fold7-cover",
+      "name": "Galaxy Z Fold7 (folded)",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": true,
+      "screen": {
+        "width": 412,
+        "height": 960,
+        "dpr": 2.625,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "fold 7 cover",
+        "fold7 cover screen"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 848,
+            "heightScrolled": 904,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 928,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-z-fold7",
+      "name": "Galaxy Z Fold7 (unfolded)",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": true,
+      "screen": {
+        "width": 984,
+        "height": 1092,
+        "dpr": 2,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "fold 7 inner",
+        "fold7 open"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 984,
+            "height": 980,
+            "heightScrolled": 1036,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 1060,
+            "height": 880,
+            "heightScrolled": 936,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-z-flip7",
+      "name": "Galaxy Z Flip7",
+      "brand": "Samsung",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": true,
+      "screen": {
+        "width": 360,
+        "height": 840,
+        "dpr": 3,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "flip 7",
+        "flip7 fe"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 360,
+            "height": 728,
+            "heightScrolled": 784,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 808,
+            "height": 256,
+            "heightScrolled": 312,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-10-pro-xl",
+      "name": "Pixel 10 Pro XL",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 448,
+        "height": 997,
+        "dpr": 3,
+        "confirmed": false
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 448,
+            "height": 866,
+            "heightScrolled": 922,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 948,
+            "height": 344,
+            "heightScrolled": 400,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-10-pro",
+      "name": "Pixel 10 Pro",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 427,
+        "height": 952,
+        "dpr": 3,
+        "confirmed": false
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 427,
+            "height": 840,
+            "heightScrolled": 896,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 920,
+            "height": 323,
+            "heightScrolled": 379,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-10",
+      "name": "Pixel 10",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 412,
+        "height": 923,
+        "dpr": 2.625,
+        "confirmed": false
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 811,
+            "heightScrolled": 867,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 891,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-10a",
+      "name": "Pixel 10a",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 412,
+        "height": 923,
+        "dpr": 2.625,
+        "confirmed": false
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 811,
+            "heightScrolled": 867,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 891,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-9-pro-xl",
+      "name": "Pixel 9 Pro XL",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2024,
+      "foldable": false,
+      "screen": {
+        "width": 448,
+        "height": 997,
+        "dpr": 3,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "8 pro"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 448,
+            "height": 866,
+            "heightScrolled": 922,
+            "source": "measured",
+            "note": "Measured on Pixel 9 Pro XL, Chrome 158 (Dec 2026)",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 948,
+            "height": 344,
+            "heightScrolled": 400,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-9-pro",
+      "name": "Pixel 9 Pro",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2024,
+      "foldable": false,
+      "screen": {
+        "width": 427,
+        "height": 952,
+        "dpr": 3,
+        "confirmed": false
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 427,
+            "height": 840,
+            "heightScrolled": 896,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 920,
+            "height": 323,
+            "heightScrolled": 379,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-9",
+      "name": "Pixel 9",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2024,
+      "foldable": false,
+      "screen": {
+        "width": 412,
+        "height": 923,
+        "dpr": 2.625,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 811,
+            "heightScrolled": 867,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 891,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-9a",
+      "name": "Pixel 9a",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 412,
+        "height": 923,
+        "dpr": 2.625,
+        "confirmed": false
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 811,
+            "heightScrolled": 867,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 891,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-8",
+      "name": "Pixel 8",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2023,
+      "foldable": false,
+      "screen": {
+        "width": 412,
+        "height": 915,
+        "dpr": 2.625,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "8a",
+        "7",
+        "7a",
+        "6",
+        "6a"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 803,
+            "heightScrolled": 859,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 883,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-10-pro-fold-cover",
+      "name": "Pixel 10 Pro Fold (folded)",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": true,
+      "screen": {
+        "width": 412,
+        "height": 900,
+        "dpr": 2.625,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "9 pro fold cover"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 788,
+            "heightScrolled": 844,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 868,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pixel-10-pro-fold",
+      "name": "Pixel 10 Pro Fold (unfolded)",
+      "brand": "Google",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": true,
+      "screen": {
+        "width": 791,
+        "height": 820,
+        "dpr": 2.625,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "9 pro fold"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 791,
+            "height": 708,
+            "heightScrolled": 764,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 788,
+            "height": 687,
+            "heightScrolled": 743,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-14",
+      "name": "Redmi Note 14",
+      "brand": "Xiaomi",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 393,
+        "height": 873,
+        "dpr": 2.75,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "redmi note 13",
+        "redmi note 15",
+        "poco",
+        "xiaomi"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 393,
+            "height": 761,
+            "heightScrolled": 817,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 841,
+            "height": 289,
+            "heightScrolled": 345,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "redmi-a5",
+      "name": "Redmi A5",
+      "brand": "Xiaomi",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 360,
+        "height": 820,
+        "dpr": 2,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "redmi a3",
+        "redmi 14c",
+        "xiaomi"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 360,
+            "height": 708,
+            "heightScrolled": 764,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 788,
+            "height": 256,
+            "heightScrolled": 312,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "oneplus-13",
+      "name": "OnePlus 13",
+      "brand": "OnePlus",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 412,
+        "height": 905,
+        "dpr": 3.5,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "oneplus 12"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 412,
+            "height": 793,
+            "heightScrolled": 849,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 873,
+            "height": 308,
+            "heightScrolled": 364,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "moto-g-2025",
+      "name": "Moto G (2025)",
+      "brand": "Motorola",
+      "type": "phone",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 360,
+        "height": 802,
+        "dpr": 2,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "motorola",
+        "moto g play",
+        "moto e"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 360,
+            "height": 690,
+            "heightScrolled": 746,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 770,
+            "height": 256,
+            "heightScrolled": 312,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ipad-pro-13-m5",
+      "name": "iPad Pro 13\" (M5)",
+      "brand": "Apple",
+      "type": "tablet",
+      "os": "ios",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 1032,
+        "height": 1376,
+        "dpr": 2,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "m4"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 1032,
+            "height": 1244,
+            "heightScrolled": 1319,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 1376,
+            "height": 900,
+            "heightScrolled": 975,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ipad-pro-11-m5",
+      "name": "iPad Pro 11\" (M5)",
+      "brand": "Apple",
+      "type": "tablet",
+      "os": "ios",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 834,
+        "height": 1210,
+        "dpr": 2,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "m4"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 834,
+            "height": 1078,
+            "heightScrolled": 1153,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 1210,
+            "height": 702,
+            "heightScrolled": 777,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ipad-air-13",
+      "name": "iPad Air 13\"",
+      "brand": "Apple",
+      "type": "tablet",
+      "os": "ios",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 1024,
+        "height": 1366,
+        "dpr": 2,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "ipad pro 12.9"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 1024,
+            "height": 1234,
+            "heightScrolled": 1309,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 1366,
+            "height": 892,
+            "heightScrolled": 967,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ipad-air-11",
+      "name": "iPad Air 11\"",
+      "brand": "Apple",
+      "type": "tablet",
+      "os": "ios",
+      "year": 2026,
+      "foldable": false,
+      "screen": {
+        "width": 820,
+        "height": 1180,
+        "dpr": 2,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 820,
+            "height": 1048,
+            "heightScrolled": 1123,
+            "source": "measured",
+            "note": "Measured on iPad Air 11\" M3, Safari 26.5 (Nov 2026)",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 1180,
+            "height": 688,
+            "heightScrolled": 763,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ipad-11",
+      "name": "iPad (A16)",
+      "brand": "Apple",
+      "type": "tablet",
+      "os": "ios",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 820,
+        "height": 1180,
+        "dpr": 2,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "ipad 10th gen",
+        "ipad 10",
+        "ipad 11th gen"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 820,
+            "height": 1048,
+            "heightScrolled": 1123,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 1180,
+            "height": 688,
+            "heightScrolled": 763,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ipad-9",
+      "name": "iPad (9th gen)",
+      "brand": "Apple",
+      "type": "tablet",
+      "os": "ios",
+      "year": 2021,
+      "foldable": false,
+      "screen": {
+        "width": 810,
+        "height": 1080,
+        "dpr": 2,
+        "confirmed": true
+      },
+      "alsoKnownAs": [
+        "ipad 10.2",
+        "ipad 8th gen",
+        "ipad 7th gen"
+      ],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 810,
+            "height": 948,
+            "heightScrolled": 1023,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 1080,
+            "height": 678,
+            "heightScrolled": 753,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ipad-mini-7",
+      "name": "iPad mini",
+      "brand": "Apple",
+      "type": "tablet",
+      "os": "ios",
+      "year": 2024,
+      "foldable": false,
+      "screen": {
+        "width": 744,
+        "height": 1133,
+        "dpr": 2,
+        "confirmed": true
+      },
+      "alsoKnownAs": [],
+      "browsers": [
+        {
+          "browser": "safari",
+          "name": "Safari",
+          "version": "27",
+          "portrait": {
+            "width": 744,
+            "height": 1001,
+            "heightScrolled": 1076,
+            "source": "measured",
+            "note": "Measured on iPad mini, Safari 26.6 (Nov 2026)",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 1133,
+            "height": 612,
+            "heightScrolled": 687,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-tab-s11",
+      "name": "Galaxy Tab S11",
+      "brand": "Samsung",
+      "type": "tablet",
+      "os": "android",
+      "year": 2025,
+      "foldable": false,
+      "screen": {
+        "width": 800,
+        "height": 1280,
+        "dpr": 2,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "tab s10",
+        "tab s9"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 800,
+            "height": 1132,
+            "heightScrolled": 1132,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 1280,
+            "height": 652,
+            "heightScrolled": 652,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-tab-a9-plus",
+      "name": "Galaxy Tab A9+",
+      "brand": "Samsung",
+      "type": "tablet",
+      "os": "android",
+      "year": 2023,
+      "foldable": false,
+      "screen": {
+        "width": 600,
+        "height": 960,
+        "dpr": 2,
+        "confirmed": false
+      },
+      "alsoKnownAs": [
+        "tab a11+",
+        "tab a8"
+      ],
+      "browsers": [
+        {
+          "browser": "chrome-android",
+          "name": "Chrome",
+          "version": "158",
+          "portrait": {
+            "width": 600,
+            "height": 812,
+            "heightScrolled": 812,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          },
+          "landscape": {
+            "width": 960,
+            "height": 452,
+            "heightScrolled": 452,
+            "source": "modelled",
+            "note": "Browser bars measured on another phone, applied to this screen",
+            "contributors": 0
+          }
+        }
+      ]
+    }
+  ]
+}
